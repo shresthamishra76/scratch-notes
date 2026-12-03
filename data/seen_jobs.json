@@ -77,12 +77,6 @@
     "title": "Software Engineer I, Fullstack (Post-Purchase International)",
     "url": "https://job-boards.greenhouse.io/affirm/jobs/7809761003"
   },
-  "00da6becb378ae96": {
-    "company": "SpaceX",
-    "first_seen": "2026-08-04",
-    "title": "Sr. Full Stack Engineer, Internal Systems",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8675900002?gh_jid=8675900002"
-  },
   "00e03ea17ce0e496": {
     "company": "Annapurna Labs (U.S.) Inc. - D63",
     "first_seen": "2026-08-27",
@@ -491,6 +485,12 @@
     "title": "Software Engineering Intern, iOS",
     "url": "https://go.vansh.nyc/1kQ"
   },
+  "05de5232cf4f25ec": {
+    "company": "Republic Finance",
+    "first_seen": "2026-12-03",
+    "title": "React Developer Intern",
+    "url": "https://go.vansh.nyc/1Qq"
+  },
   "05e3bc1f1bb9240b": {
     "company": "Anduril",
     "first_seen": "2026-10-25",
@@ -544,12 +544,6 @@
     "first_seen": "2026-11-01",
     "title": "Software Engineer Project Intern, Content AI Infrastructure",
     "url": "https://go.vansh.nyc/18G"
-  },
-  "06a59cde2a3b1c3d": {
-    "company": "SpaceX",
-    "first_seen": "2026-08-04",
-    "title": "Spring 2027 Software Engineering Internship/Co-op",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8621756002?gh_jid=8621756002"
   },
   "06ab52aedaa4efb0": {
     "company": "Castelion",
@@ -845,12 +839,6 @@
     "title": "Programmer Analyst Intern",
     "url": "https://go.vansh.nyc/1FH"
   },
-  "0974a14898172579": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Transaction Platform",
-    "url": "https://lifeattiktok.com/search/7669943120351906053"
-  },
   "098972aa492c4a8f": {
     "company": "Wells Fargo",
     "first_seen": "2026-09-11",
@@ -1114,6 +1102,12 @@
     "first_seen": "2026-11-04",
     "title": "Behavior Machine Learning Engineer Intern, World Models",
     "url": "https://go.vansh.nyc/1eF"
+  },
+  "0c5b1d25169c42d5": {
+    "company": "Yazaki",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer Intern, EI Software",
+    "url": "https://go.vansh.nyc/1Rd"
   },
   "0c763497545837fc": {
     "company": "LSEG",
@@ -1457,12 +1451,6 @@
     "title": "Software Engineer Intern",
     "url": "https://job-boards.greenhouse.io/cloudflare/jobs/8052785"
   },
-  "1018967370887995": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Business Integrity",
-    "url": "https://lifeattiktok.com/search/7668584916620527925"
-  },
   "10386fee8e085e65": {
     "company": "GCM Grosvenor",
     "first_seen": "2026-10-26",
@@ -1546,6 +1534,12 @@
     "first_seen": "2026-09-10",
     "title": "Summer 2027 AI Software Engineering Internship",
     "url": "https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301902"
+  },
+  "111a07c2465ff5a4": {
+    "company": "Rivian and Volkswagen Group Technologies",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineering Intern - Connected Systems (May/June - December 2027)",
+    "url": "https://zapply.jobs/l/d/ashby-rivianvw.tech-220a440e-5298-4450-a00d-a4fb6391c1d6?s=gh-internships-2027"
   },
   "113ee121af637bb7": {
     "company": "Solidigm",
@@ -1811,12 +1805,6 @@
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/3F"
   },
-  "13a6569e16772405": {
-    "company": "Microsoft",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, AI/ML & LLM",
-    "url": "https://apply.careers.microsoft.com/careers?query=intern&start=0&location=untied+states&sort_by=relevance&filter_include_remote=1&filter_include_relocation=0&pid=1970393556922929"
-  },
   "13a9a117381fced0": {
     "company": "Veterans United Home Loans",
     "first_seen": "2026-10-23",
@@ -1840,6 +1828,12 @@
     "first_seen": "2026-11-06",
     "title": "Platform Engineering Intern",
     "url": "https://go.vansh.nyc/1jm"
+  },
+  "13ff552082c19575": {
+    "company": "Zoox",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer Intern, Mobile Developer Experience",
+    "url": "https://go.vansh.nyc/1QK"
   },
   "13ff89ed2ffab293": {
     "company": "ByteDance",
@@ -1906,6 +1900,12 @@
     "first_seen": "2026-11-12",
     "title": "Software Engineer Intern, RCI",
     "url": "https://go.vansh.nyc/1vo"
+  },
+  "14876bfbffdf5fb1": {
+    "company": "First PREMIER Bank",
+    "first_seen": "2026-12-03",
+    "title": "Software Development Intern",
+    "url": "https://go.vansh.nyc/1Ph"
   },
   "1493b91bec9d7266": {
     "company": "Hearst",
@@ -2045,6 +2045,12 @@
     "title": "Software Engineering INTERN",
     "url": "https://zapply.jobs/l/d/microsoft-200055967?s=gh-internships-2027"
   },
+  "16561557df0db46b": {
+    "company": "BAE Systems",
+    "first_seen": "2026-12-03",
+    "title": "Systems Engineer Intern (Mechanical Focus), Summer 2027",
+    "url": "https://zapply.jobs/l/d/phenom-bae-systems-130026BR?s=gh-internships-2027"
+  },
   "1662fa5e73278df7": {
     "company": "MKS Instruments",
     "first_seen": "2026-11-12",
@@ -2140,6 +2146,12 @@
     "first_seen": "2026-11-11",
     "title": "Intern, Software Developer/Engineering",
     "url": "https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-8666?s=gh-internships-2027"
+  },
+  "177978610f3f2cd8": {
+    "company": "Affirm",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003"
   },
   "17806ce2b63ee51c": {
     "company": "Tesla",
@@ -2267,12 +2279,6 @@
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/1kc"
   },
-  "19332e21ddacb8e8": {
-    "company": "Melius",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineering Intern",
-    "url": "https://jobs.ashbyhq.com/melius/b61f063a-4f94-4e50-a4ef-05aaab552280"
-  },
   "193f0604bd472a0b": {
     "company": "CVS Health",
     "first_seen": "2026-10-25",
@@ -2309,11 +2315,11 @@
     "title": "Software Engineering Intern (Command",
     "url": "https://jobs.lever.co/hermeus/a3a1f0ea-6a4f-42e5-81c8-3b34dac22a67"
   },
-  "19c02475abc70750": {
-    "company": "Uline",
-    "first_seen": "2026-08-04",
-    "title": "Software Development Internship - Sum",
-    "url": "https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Software-Development-Internship---Summer-2027_R265684"
+  "19c2f3e8c944c08a": {
+    "company": "KBR Wyle Services",
+    "first_seen": "2026-12-03",
+    "title": "Data Processing Systems Engineer Intern",
+    "url": "https://go.vansh.nyc/1QF"
   },
   "19cd7de1bf63ac05": {
     "company": "BorgWarner",
@@ -2405,6 +2411,18 @@
     "title": "Laser and Experimental Systems Engineering Graduate Intern - Summer 2027",
     "url": "https://zapply.jobs/l/d/sr-llnl-3743990016985006?s=gh-internships-2027"
   },
+  "1aeab9a385392741": {
+    "company": "Northrop Grumman",
+    "first_seen": "2026-12-03",
+    "title": "2027 Software Engineering Intern - Chandler AZ",
+    "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262806?s=gh-internships-2027"
+  },
+  "1af30d2181a02443": {
+    "company": "T-Mobile",
+    "first_seen": "2026-12-03",
+    "title": "Summer 2027 Software Engineering Internship",
+    "url": "https://zapply.jobs/l/d/workday-tmobile-external-REQ383974?s=gh-internships-2027"
+  },
   "1b0fb945a7588bdc": {
     "company": "RTX",
     "first_seen": "2026-08-27",
@@ -2441,6 +2459,12 @@
     "title": "Junior Full-Stack Engineer Intern",
     "url": "https://go.vansh.nyc/Qx"
   },
+  "1b659480180af562": {
+    "company": "Apex Technology, Inc.",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineering Intern, Test & Automation",
+    "url": "https://go.vansh.nyc/1Qb"
+  },
   "1b9770f3038c4f3a": {
     "company": "GDIT",
     "first_seen": "2026-09-15",
@@ -2453,23 +2477,11 @@
     "title": "Software Engineering Intern",
     "url": "https://zapply.jobs/l/d/workday-kla-search-2641581?s=gh-internships-2027"
   },
-  "1bbccda1898edd45": {
-    "company": "Samsara",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineering Internship - San",
-    "url": "https://www.samsara.com/company/careers/roles/8082091?gh_jid=8082091"
-  },
   "1be0438e5fd0badc": {
     "company": "Jabil",
     "first_seen": "2026-11-24",
     "title": "IT Programmer Analyst Intern",
     "url": "https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2472386?s=gh-internships-2027"
-  },
-  "1befae9bc950c057": {
-    "company": "GoDaddy",
-    "first_seen": "2026-08-04",
-    "title": "Software Development Engineer Intern",
-    "url": "https://job-boards.greenhouse.io/eventsandinterns/jobs/7820942003"
   },
   "1bf0a58492d37f0a": {
     "company": "General Motors",
@@ -2560,12 +2572,6 @@
     "first_seen": "2026-09-10",
     "title": "University - Summer 2027 Quantum Computing Research Intern",
     "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0249046"
-  },
-  "1c9901d883e1c7a7": {
-    "company": "RTX",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Fleet Health Instrumentation",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-CA-FULLERTON-675--1801-Hughes-Dr--BLDG-675/Software-Engineering-Intern--Summer-2027-_01863012"
   },
   "1ca4853148663a5e": {
     "company": "General Motors",
@@ -3028,6 +3034,12 @@
     "first_seen": "2026-10-24",
     "title": "AI/ML Engineering Intern",
     "url": "https://zapply.jobs/l/d/greenhouse-amperesand-4465899009?s=gh-internships-2027"
+  },
+  "216d673bf3ea19f1": {
+    "company": "T-Mobile",
+    "first_seen": "2026-12-03",
+    "title": "Summer 2027 Software Engineering Internship",
+    "url": "https://zapply.jobs/l/d/workday-tmobile-external-REQ383981?s=gh-internships-2027"
   },
   "217aec837ee08e29": {
     "company": "ByteDance",
@@ -3508,6 +3520,12 @@
     "first_seen": "2026-11-05",
     "title": "Machine Learning Engineer Intern",
     "url": "https://go.vansh.nyc/1hz"
+  },
+  "26d7dcabc538ad28": {
+    "company": "Staples",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer Intern, Enterprise Product & Pricing Platforms",
+    "url": "https://go.vansh.nyc/1PA"
   },
   "26ddf9caa58f6dbb": {
     "company": "Rocket Lab",
@@ -4042,12 +4060,6 @@
     "first_seen": "2026-10-25",
     "title": "Software Engineer Intern, Enterprise Technology Services",
     "url": "https://go.vansh.nyc/70"
-  },
-  "2d74cdab83d5b471": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Ads Measurement Signal and Privacy",
-    "url": "https://lifeattiktok.com/search/7668582031916435717"
   },
   "2d8a4ff24620c6da": {
     "company": "Skydio",
@@ -5099,6 +5111,12 @@
     "title": "Software Development Intern",
     "url": "https://go.vansh.nyc/1ix"
   },
+  "396be2b7756d0c1a": {
+    "company": "Motorola Solutions",
+    "first_seen": "2026-12-03",
+    "title": "Presales Systems Engineer Intern (Summer 2027 Internship)",
+    "url": "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71130?s=gh-internships-2027"
+  },
   "39977c3c789ddc3d": {
     "company": "Proofpoint",
     "first_seen": "2026-12-02",
@@ -5284,6 +5302,12 @@
     "first_seen": "2026-11-08",
     "title": "Systems Engineer Intern",
     "url": "https://go.vansh.nyc/1mV"
+  },
+  "3b7caaf510930da2": {
+    "company": "RFA Engineering Dubuque Office",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineering Intern",
+    "url": "https://go.vansh.nyc/1PJ"
   },
   "3ba1c66a39b92ce4": {
     "company": "Western Digital",
@@ -5981,12 +6005,6 @@
     "title": "Embedded Software Engineer Intern",
     "url": "https://go.vansh.nyc/cV"
   },
-  "43473b31514cd449": {
-    "company": "SpaceX",
-    "first_seen": "2026-08-04",
-    "title": "Summer 2027 Software Engineering Internship/Co-op",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8621757002?gh_jid=8621757002"
-  },
   "43525206df353d03": {
     "company": "Salesforce",
     "first_seen": "2026-10-19",
@@ -5998,18 +6016,6 @@
     "first_seen": "2026-11-06",
     "title": "Software Engineer Intern, AI Engineering",
     "url": "https://zapply.jobs/l/d/greenhouse-roku-8258241?s=gh-internships-2027"
-  },
-  "438631abc440f5d0": {
-    "company": "RTX",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Fleet Health Instrumentation",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Software-Engineering-Intern--Summer-2027-_01863072"
-  },
-  "439dfd35a02c8475": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Trust and Safety-Engineering",
-    "url": "https://lifeattiktok.com/search/7662700594251958581"
   },
   "43a007997812a1e5": {
     "company": "Western & Southern Financial Group",
@@ -6155,6 +6161,18 @@
     "title": "Platform Engineering Intern",
     "url": "https://go.vansh.nyc/1Ds"
   },
+  "4511463be9b031ab": {
+    "company": "Rivian and Volkswagen Group Technologies",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineering Intern, Applications, Infotainment & Mobile",
+    "url": "https://go.vansh.nyc/1PK"
+  },
+  "45153ab9232203c8": {
+    "company": "Podium",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineering Intern",
+    "url": "https://zapply.jobs/l/d/greenhouse-podium81-8396524?s=gh-internships-2027"
+  },
   "45535d2cd3da2d5c": {
     "company": "Beli",
     "first_seen": "2026-10-31",
@@ -6244,6 +6262,12 @@
     "first_seen": "2026-11-12",
     "title": "Embedded Software Development Intern - Summer 2027",
     "url": "https://zapply.jobs/l/d/workday-caci-external-333147?s=gh-internships-2027"
+  },
+  "464f631e7469274e": {
+    "company": "Rivian and Volkswagen Group Technologies",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineering Intern - Applications, Infotainment & Mobile (May/June - December 2027)",
+    "url": "https://zapply.jobs/l/d/ashby-rivianvw.tech-046d2458-3f89-4745-ab71-1f9936788fd4?s=gh-internships-2027"
   },
   "465985a87274d28b": {
     "company": "fab2",
@@ -6358,6 +6382,12 @@
     "first_seen": "2026-11-02",
     "title": "Summer 2027 Software Engineering Internship",
     "url": "https://zapply.jobs/l/d/workday-tmobile-external-REQ380882?s=gh-internships-2027"
+  },
+  "47d725bec4164928": {
+    "company": "GoFundMe",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/1PN"
   },
   "47f0c7052bf1c144": {
     "company": "Moog",
@@ -6725,12 +6755,6 @@
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/g3"
   },
-  "4b29f4e53e3553ea": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Backend Software Engineer Intern, Global E-Commerce",
-    "url": "https://lifeattiktok.com/search/7668834837268416821"
-  },
   "4b2e739d236c7105": {
     "company": "General Motors",
     "first_seen": "2026-10-18",
@@ -6929,12 +6953,6 @@
     "title": "Summer 2027 IFI Application Software Engineering Internship",
     "url": "https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301906"
   },
-  "4d68a4b8f3f379d4": {
-    "company": "Netsmart",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern",
-    "url": "https://ntst.wd1.myworkdayjobs.com/careers/job/Overland-Park-KS/Software-Engineer-Intern--Summer-2027-Internship-_R015667"
-  },
   "4d731b54a2cee94b": {
     "company": "Cigna",
     "first_seen": "2026-11-13",
@@ -7085,6 +7103,12 @@
     "title": "IT Developer Analyst Intern",
     "url": "https://zapply.jobs/l/d/workday-dtna-dtna-external-DT-20681?s=gh-internships-2027"
   },
+  "4f382a2135b7f660": {
+    "company": "RTX",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineering Intern (Summer 2027)",
+    "url": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01892435?s=gh-internships-2027"
+  },
   "4f4ed22e12db56ed": {
     "company": "SpaceX",
     "first_seen": "2026-10-25",
@@ -7114,12 +7138,6 @@
     "first_seen": "2026-11-11",
     "title": "Digital Signal Processing ML Software Development Co-op",
     "url": "https://zapply.jobs/l/d/workday-boseallaboutme-bose-careers-R29372?s=gh-internships-2027"
-  },
-  "4fc3dd6d881cbcca": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Ads Interface",
-    "url": "https://lifeattiktok.com/search/7669705785962727733"
   },
   "4fc7c996b739bc42": {
     "company": "Entrust",
@@ -7258,12 +7276,6 @@
     "first_seen": "2026-10-25",
     "title": "Software Engineer Intern, C++",
     "url": "https://go.vansh.nyc/3z"
-  },
-  "5172bfe6d499090a": {
-    "company": "TransMarket Group",
-    "first_seen": "2026-08-04",
-    "title": "Algorithmic Trader Intern",
-    "url": "https://job-boards.greenhouse.io/transmarketgroup/jobs/5151581007?gh_jid=5151581007"
   },
   "518236cf1d21034b": {
     "company": "Garmin",
@@ -7469,12 +7481,6 @@
     "title": "Systems Engineering Intern",
     "url": "https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2472022?s=gh-internships-2027"
   },
-  "53ce655b6e69ce7c": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Backend Software Engineer Intern, Social Foundation",
-    "url": "https://lifeattiktok.com/search/7667935565120112949"
-  },
   "53f9713538ff5d53": {
     "company": "Microsoft",
     "first_seen": "2026-10-01",
@@ -7564,6 +7570,12 @@
     "first_seen": "2026-10-29",
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/Yw"
+  },
+  "54d2fe21884b5a9f": {
+    "company": "RTX",
+    "first_seen": "2026-12-03",
+    "title": "Part time Software Engineer Co-op (Remote) (Closed)",
+    "url": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01892812?s=gh-internships-2027"
   },
   "54da2e05c29b4596": {
     "company": "Highmark Health",
@@ -7847,12 +7859,6 @@
     "title": "2027 Machine Learning Engineer Intern",
     "url": "https://zapply.jobs/l/d/greenhouse-andurilindustries-5274037007?s=gh-internships-2027"
   },
-  "57af32f0c77d29e8": {
-    "company": "Microsoft",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Security & Identity",
-    "url": "https://apply.careers.microsoft.com/careers?query=intern&start=0&location=untied+states&sort_by=relevance&filter_include_remote=1&filter_include_relocation=0&pid=1970393556922930"
-  },
   "57ecb2546639f551": {
     "company": "TikTok",
     "first_seen": "2026-11-01",
@@ -8003,12 +8009,6 @@
     "title": "Summer Intern - Software Engineering - Quality Assurance",
     "url": "https://zapply.jobs/l/d/workday-allegion-careers-JR37856?s=gh-internships-2027"
   },
-  "5a362c9478d3b20c": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Frontend Engineer Intern, Global CRM",
-    "url": "https://lifeattiktok.com/search/7669711026846058757"
-  },
   "5a37731653e53f27": {
     "company": "RTX",
     "first_seen": "2026-09-30",
@@ -8086,12 +8086,6 @@
     "first_seen": "2026-11-13",
     "title": "Software Development Intern, Video Surveillance Software",
     "url": "https://go.vansh.nyc/1yE"
-  },
-  "5b0af0f8ed0f3a71": {
-    "company": "Microsoft",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, CoreAI",
-    "url": "https://apply.careers.microsoft.com/careers?query=intern&start=0&location=untied+states&sort_by=relevance&filter_include_remote=1&filter_include_relocation=0"
   },
   "5b25228a42709fd0": {
     "company": "KBR",
@@ -8290,12 +8284,6 @@
     "first_seen": "2026-10-26",
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/DW"
-  },
-  "5d63215623517046": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Global CRM",
-    "url": "https://lifeattiktok.com/search/7669711844487399685"
   },
   "5d6ab1aeaf83a227": {
     "company": "Auctor",
@@ -8561,12 +8549,6 @@
     "title": "Quantitative Technologist Intern, C++",
     "url": "https://go.vansh.nyc/3R"
   },
-  "6063a95d63fa6da1": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Backend Software Engineer Intern, Product Infrastructure",
-    "url": "https://lifeattiktok.com/search/7667935633764370741"
-  },
   "60661efd8f30728f": {
     "company": "Cisco",
     "first_seen": "2026-09-22",
@@ -8765,6 +8747,12 @@
     "title": "Machine Learning Engineering Intern",
     "url": "https://zapply.jobs/l/d/workday-avav-avav-8941?s=gh-internships-2027"
   },
+  "62729f4a4f960f44": {
+    "company": "Convoke",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/1Qs"
+  },
   "62810b9fcbf2b7e2": {
     "company": "RTX",
     "first_seen": "2026-11-03",
@@ -8848,12 +8836,6 @@
     "first_seen": "2026-10-28",
     "title": "Software Engineer Intern, Technology Innovation",
     "url": "https://go.vansh.nyc/X8"
-  },
-  "6304dff68704a528": {
-    "company": "ByteDance",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Distributed NoSQL Database Systems",
-    "url": "https://joinbytedance.com/search/7668373268886161669"
   },
   "63087230e1c2c077": {
     "company": "Sun Life",
@@ -9005,6 +8987,12 @@
     "title": "Systems Engineering Intern, AI Experience",
     "url": "https://go.vansh.nyc/f7"
   },
+  "64f2d26ad6defa6f": {
+    "company": "Affirm",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer Intern (Summer 2027), Early Career",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003"
+  },
   "6503693d0d21b99a": {
     "company": "ShopBack",
     "first_seen": "2026-11-01",
@@ -9028,12 +9016,6 @@
     "first_seen": "2026-09-14",
     "title": "DevOps & Backend Software Engineer Intern (Undergraduate)",
     "url": "https://zapply.jobs/l/d/workday-wexinc-wexinc-R22584?s=gh-internships-2027"
-  },
-  "653fbe907976efaf": {
-    "company": "Samsara",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineering Internship - San Fransisco ",
-    "url": "https://www.samsara.com/company/careers/roles/8082091?gh_jid=8082091"
   },
   "655ab881538c3c17": {
     "company": "UMB",
@@ -9251,6 +9233,12 @@
     "title": "Software Engineering Intern",
     "url": "https://go.vansh.nyc/1H6"
   },
+  "67c6bf52730142f3": {
+    "company": "Gd Ais",
+    "first_seen": "2026-12-03",
+    "title": "Network Developer Intern",
+    "url": "https://go.vansh.nyc/1Pj"
+  },
   "67c903a23b064582": {
     "company": "General Dynamics Mission Systems",
     "first_seen": "2026-10-25",
@@ -9352,6 +9340,12 @@
     "first_seen": "2026-11-01",
     "title": "Software Engineer Intern, Global E-commerce-Search",
     "url": "https://go.vansh.nyc/188"
+  },
+  "68d7bb193f17259e": {
+    "company": "Booz Allen Hamilton",
+    "first_seen": "2026-12-03",
+    "title": "Software Developer Intern, Games",
+    "url": "https://go.vansh.nyc/1R3"
   },
   "68f0e3b9710dd70a": {
     "company": "Zus Health",
@@ -9659,12 +9653,6 @@
     "title": "Product Developer Intern",
     "url": "https://go.vansh.nyc/1ek"
   },
-  "6c67be19ea692655": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, AI Agent & Global Revenue Platform",
-    "url": "https://lifeattiktok.com/search/7669712589169117445"
-  },
   "6c7631b017880a40": {
     "company": "ByteDance",
     "first_seen": "2026-11-01",
@@ -9682,12 +9670,6 @@
     "first_seen": "2026-10-23",
     "title": "Android Developer Intern",
     "url": "https://jobs.ashbyhq.com/allen-control-systems/1cd2b432-9a01-4ae0-8eb2-6ebd9c278b94"
-  },
-  "6ca6502e267e8bbe": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Privacy and Security",
-    "url": "https://lifeattiktok.com/search/7667935739300317493"
   },
   "6ca6514629102649": {
     "company": "Genentech",
@@ -10355,12 +10337,6 @@
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/PT"
   },
-  "734810f63199d108": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Intelligent Creation-Camera",
-    "url": "https://lifeattiktok.com/search/7668862422178318597"
-  },
   "7348c84c039ba84f": {
     "company": "NVIDIA",
     "first_seen": "2026-10-31",
@@ -10475,12 +10451,6 @@
     "title": "Software Engineering Intern (Summer 2027)",
     "url": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01883026?s=gh-internships-2027"
   },
-  "740aa2e14648e985": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, TikTok-Social-Friending",
-    "url": "https://lifeattiktok.com/search/7667935399050692917"
-  },
   "740d4c636f4e4e3c": {
     "company": "Emerson Electric",
     "first_seen": "2026-09-16",
@@ -10492,12 +10462,6 @@
     "first_seen": "2026-08-11",
     "title": "IT Business Analyst Internship",
     "url": "https://jobs.smartrecruiters.com/NorthwesternMutual/85751624"
-  },
-  "745582f0bb8e13e1": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern",
-    "url": "https://lifeattiktok.com/search/7668725183121000757"
   },
   "745c03dce19bd9e7": {
     "company": "KLA",
@@ -10678,12 +10642,6 @@
     "first_seen": "2026-10-30",
     "title": "Full-Stack Software Development Intern",
     "url": "https://zapply.jobs/l/d/workday-cmu-sei-2025287?s=gh-internships-2027"
-  },
-  "75e70973acbbb7fb": {
-    "company": "Microsoft",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Fullstack Product (Web + Services)",
-    "url": "https://apply.careers.microsoft.com/careers?query=intern&start=0&location=untied+states&sort_by=relevance&filter_include_remote=1&filter_include_relocation=0&pid=1970393556922922"
   },
   "75e84b4b10c5598d": {
     "company": "Activision Blizzard",
@@ -11423,12 +11381,6 @@
     "title": "Software Engineering Intern",
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Armenia-Yerevan/Software-Engineering-Intern_JR2030226"
   },
-  "7dfb01588655f0eb": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Trust and Safety-Engineering",
-    "url": "https://lifeattiktok.com/search/7662684280234232117"
-  },
   "7e089a24afe603fe": {
     "company": "TEL",
     "first_seen": "2026-09-11",
@@ -11668,12 +11620,6 @@
     "first_seen": "2026-11-01",
     "title": "Software Engineering Intern",
     "url": "https://go.vansh.nyc/17t"
-  },
-  "808594db83228e88": {
-    "company": "ByteDance",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Distributed NoSQL Database Systems",
-    "url": "https://joinbytedance.com/search/7668374190764050741"
   },
   "809860dbb2258d48": {
     "company": "Coinbase",
@@ -13139,12 +13085,6 @@
     "title": "Web Developer Intern - WordPress and Woocommerce",
     "url": "https://zapply.jobs/l/d/sr-Codeage-743999669081604?s=gh-internships-2027"
   },
-  "90aa708e003447a8": {
-    "company": "Microsoft",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Cloud & Distributed Backend",
-    "url": "https://apply.careers.microsoft.com/careers?query=intern&start=0&location=untied+states&sort_by=relevance&filter_include_remote=1&filter_include_relocation=0&pid=1970393556922923"
-  },
   "90eb0651b5f4e5ed": {
     "company": "Blue Origin",
     "first_seen": "2026-09-30",
@@ -13343,6 +13283,12 @@
     "title": "Summer 2027 Software Engineering Internship",
     "url": "https://zapply.jobs/l/d/workday-tmobile-external-REQ380886?s=gh-internships-2027"
   },
+  "93233fdf4d9e3e6f": {
+    "company": "HCSC",
+    "first_seen": "2026-12-03",
+    "title": "Infrastructure Engineer Intern",
+    "url": "https://go.vansh.nyc/1R8"
+  },
   "9333e27985b703a0": {
     "company": "ByteDance",
     "first_seen": "2026-08-06",
@@ -13354,6 +13300,12 @@
     "first_seen": "2026-10-25",
     "title": "Robot Software Engineer Intern",
     "url": "https://go.vansh.nyc/hI"
+  },
+  "938bbc16ab9e8cbb": {
+    "company": "Palantir",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer Intern, Production Infrastructure",
+    "url": "https://go.vansh.nyc/1PR"
   },
   "9396fe99e0e0c6dc": {
     "company": "GE Healthcare",
@@ -13697,12 +13649,6 @@
     "title": "Software Engineering Intern",
     "url": "https://go.vansh.nyc/5U"
   },
-  "97abe84a43369b29": {
-    "company": "Samsara",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineering Intern",
-    "url": "https://www.samsara.com/company/careers/roles/8082091?gh_jid=8082091"
-  },
   "97bf13701deedb9b": {
     "company": "L3Harris Technologies",
     "first_seen": "2026-10-27",
@@ -13786,6 +13732,12 @@
     "first_seen": "2026-10-26",
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/Jh"
+  },
+  "991c2d462559315e": {
+    "company": "Affirm",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/1Qo"
   },
   "991f9aececfe8a9d": {
     "company": "Amazon",
@@ -14333,12 +14285,6 @@
     "title": "Co-op – Software Engineer (R&D) – Cambridge, MA – January - August 2027",
     "url": "https://zapply.jobs/l/d/workday-philips-jobs-and-careers-588891?s=gh-internships-2027"
   },
-  "9fd697ed9eaa94af": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Backend Software Engineer Intern, Social Friending",
-    "url": "https://lifeattiktok.com/search/7667934635573692725"
-  },
   "9fef6c274f4cdd08": {
     "company": "Northrop Grumman",
     "first_seen": "2026-10-17",
@@ -14656,6 +14602,12 @@
     "first_seen": "2026-09-11",
     "title": "Software Engineer, Internship - Infrastructure",
     "url": "https://zapply.jobs/l/d/lever-palantir-f221738b-e97c-4ce3-a12a-17ada2b855e4?s=gh-internships-2027"
+  },
+  "a34c334ea56563de": {
+    "company": "Texas Instruments",
+    "first_seen": "2026-12-03",
+    "title": "Systems Engineering Intern -MEMS",
+    "url": "https://zapply.jobs/l/d/oracle-texas-instruments-25016337?s=gh-internships-2027"
   },
   "a3773c7c54be89f1": {
     "company": "HP Inc",
@@ -15281,6 +15233,12 @@
     "title": "Software Engineering Co-op, Enterprise Applications",
     "url": "https://go.vansh.nyc/RH"
   },
+  "aa95b4cdb5de8c5f": {
+    "company": "Palantir",
+    "first_seen": "2026-12-03",
+    "title": "Forward Deployed Software Engineer Intern, US Government",
+    "url": "https://go.vansh.nyc/1PQ"
+  },
   "aaa4248bb9775ff9": {
     "company": "Notion",
     "first_seen": "2026-11-06",
@@ -15545,6 +15503,12 @@
     "title": "Software Engineer Intern, R&D",
     "url": "https://jobs.keysight.com/jobs/54805?icims=1"
   },
+  "addfbb55f705cb87": {
+    "company": "Northrop Grumman",
+    "first_seen": "2026-12-03",
+    "title": "2027 Intern Software Engineer",
+    "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10245255?s=gh-internships-2027"
+  },
   "adeb6230580f00af": {
     "company": "Compassion International",
     "first_seen": "2026-11-20",
@@ -15730,12 +15694,6 @@
     "first_seen": "2026-10-23",
     "title": "Software Development Engineer in Test Co-op",
     "url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Acton-Massachusetts/Co-op--Software-Development-Engineer-in-Test--January---June-2027--Hybrid-_REQ-2026-18026"
-  },
-  "afb325fd3ce6ae75": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Backend Software Engineer Intern, PGC-Digital Content Center",
-    "url": "https://lifeattiktok.com/search/7667934302872537397"
   },
   "afb3c7b1bc56b6a1": {
     "company": "Booz Allen Hamilton",
@@ -15995,12 +15953,6 @@
     "title": "Intern, Software Engineer AI Agents (Fall 2026/Winter 2027)",
     "url": "https://zapply.jobs/l/d/greenhouse-botauto-5429357008?s=gh-internships-2027"
   },
-  "b3594479e0b7436c": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Global Live-Foundation",
-    "url": "https://lifeattiktok.com/search/7667935150530840837"
-  },
   "b365430c22379ca6": {
     "company": "Tesla",
     "first_seen": "2026-10-25",
@@ -16258,12 +16210,6 @@
     "first_seen": "2026-11-01",
     "title": "Software Engineer Intern, Recommendation Architecture, Feeds Infrastructure",
     "url": "https://go.vansh.nyc/18o"
-  },
-  "b5b9e5441268441a": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Backend Software Engineer Intern, Global E-Commerce",
-    "url": "https://lifeattiktok.com/search/7668834837268138293"
   },
   "b5f028225bb295eb": {
     "company": "Whoop",
@@ -16985,12 +16931,6 @@
     "title": "Software Engineer Intern, SI Hardware Infrastructure",
     "url": "https://go.vansh.nyc/1b3"
   },
-  "bce90544956fc442": {
-    "company": "ByteDance",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, AI Platform",
-    "url": "https://joinbytedance.com/search/7668212952030841093"
-  },
   "bceaa2bafe79ecab": {
     "company": "RTX",
     "first_seen": "2026-11-05",
@@ -17345,6 +17285,12 @@
     "title": "Software Engineering Intern, Engineering Productivity",
     "url": "https://go.vansh.nyc/1Jx"
   },
+  "c14b03d9acf41b6e": {
+    "company": "Anduril",
+    "first_seen": "2026-12-03",
+    "title": "Business Systems Engineer Intern",
+    "url": "https://go.vansh.nyc/1QI"
+  },
   "c14dfabf50806eab": {
     "company": "Dow Jones",
     "first_seen": "2026-10-31",
@@ -17573,12 +17519,6 @@
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/1MJ"
   },
-  "c3ad138d7f98a6e4": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Creative Intelligence and Brand Innovation",
-    "url": "https://lifeattiktok.com/search/7668642761473902901"
-  },
   "c3d3465b3964c0c1": {
     "company": "Philips",
     "first_seen": "2026-10-21",
@@ -17723,12 +17663,6 @@
     "title": "2027 Summer Intern, BS/MS, Software Engineering, Maneuvering Tech",
     "url": "https://zapply.jobs/l/d/greenhouse-waymo-8203200?s=gh-internships-2027"
   },
-  "c545a92de05c1047": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Data Arch - E-commerce",
-    "url": "https://lifeattiktok.com/search/7668582086899763461"
-  },
   "c553262f999b670a": {
     "company": "CACI",
     "first_seen": "2026-11-09",
@@ -17782,6 +17716,12 @@
     "first_seen": "2026-10-25",
     "title": "Frontend Software Engineer Intern",
     "url": "https://go.vansh.nyc/eS"
+  },
+  "c59ef0f1447134d6": {
+    "company": "NVIDIA",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer Intern, AI Inference Systems",
+    "url": "https://go.vansh.nyc/1PF"
   },
   "c5a02ab0b7094568": {
     "company": "NVIDIA",
@@ -17914,6 +17854,12 @@
     "first_seen": "2026-10-10",
     "title": "Software Engineering Intern (Summer 2027)",
     "url": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01876467?s=gh-internships-2027"
+  },
+  "c761e288a5fc4b00": {
+    "company": "Garmin International",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/1Pt"
   },
   "c76ed3d7dd009993": {
     "company": "CACI",
@@ -18311,6 +18257,12 @@
     "title": "Software Engineer Intern, Dealer",
     "url": "https://jobs.ashbyhq.com/talos-trading/91fd5274-3b6b-43cf-b366-9f6dc2ae5977"
   },
+  "cbf796223cb8702a": {
+    "company": "Podium",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/1PG"
+  },
   "cbf95d4534bb9b65": {
     "company": "Texas Instruments",
     "first_seen": "2026-11-20",
@@ -18646,12 +18598,6 @@
     "first_seen": "2026-11-09",
     "title": "Software Engineer Intern",
     "url": "https://zapply.jobs/l/d/workday-wexinc-wexinc-R22542?s=gh-internships-2027"
-  },
-  "d0b8b3141604a43b": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Data Arch - E-commerce",
-    "url": "https://lifeattiktok.com/search/7668582146236631349"
   },
   "d0db488577c14d23": {
     "company": "Schonfeld",
@@ -19121,12 +19067,6 @@
     "title": "Agent Evaluation & Evolution Machine Learning Engineer Intern, AML-Ark-US",
     "url": "https://go.vansh.nyc/14f"
   },
-  "d51253c6f3c0057c": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, TikTok-Agentic Creation-AIGC",
-    "url": "https://lifeattiktok.com/search/7668675500744837381"
-  },
   "d5163cab45a0e4cd": {
     "company": "Skydio",
     "first_seen": "2026-10-21",
@@ -19445,12 +19385,6 @@
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/7e"
   },
-  "d755d767244ea142": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Code Graph and Quality Validation",
-    "url": "https://lifeattiktok.com/search/7667935738376227077"
-  },
   "d758dff437f868be": {
     "company": "Cisco",
     "first_seen": "2026-11-03",
@@ -19498,6 +19432,12 @@
     "first_seen": "2026-11-10",
     "title": "Software Engineering Intern",
     "url": "https://go.vansh.nyc/1rP"
+  },
+  "d8501ba4e294ff42": {
+    "company": "Rivian and Volkswagen Group Technologies",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineering Intern - Vehicle Controls (May/June - December 2027)",
+    "url": "https://zapply.jobs/l/d/ashby-rivianvw.tech-45c38077-8bc0-43d2-aae6-e4602a7102d4?s=gh-internships-2027"
   },
   "d89614ac77cc341e": {
     "company": "Palantir",
@@ -19775,17 +19715,17 @@
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/1Fx"
   },
-  "dbbc03b4620af435": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Shoot Experience Optimization",
-    "url": "https://lifeattiktok.com/search/7668921505254410549"
-  },
   "dbbd0228073c9214": {
     "company": "GEI Consultants",
     "first_seen": "2026-11-18",
     "title": "Web Developer Intern",
     "url": "https://go.vansh.nyc/1BP"
+  },
+  "dbd88e75a9d7007a": {
+    "company": "Rivian and Volkswagen Group Technologies",
+    "first_seen": "2026-12-03",
+    "title": "Software Engineer Intern, Connected Systems",
+    "url": "https://go.vansh.nyc/1PM"
   },
   "dc0d9a9e28638099": {
     "company": "Allegion",
@@ -20177,12 +20117,6 @@
     "title": "Quantitative Research Analyst Internship",
     "url": "https://go.vansh.nyc/4V"
   },
-  "e020569d0a28f032": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Growth Innovation",
-    "url": "https://lifeattiktok.com/search/7667934860750063925"
-  },
   "e024399138b22b60": {
     "company": "Tesla",
     "first_seen": "2026-11-03",
@@ -20194,12 +20128,6 @@
     "first_seen": "2026-08-15",
     "title": "Business Analyst (Co-op), DA&AI",
     "url": "https://campbellsoup.wd5.myworkdayjobs.com/externalcareers_globalsite/job/USA---Remote/Business-Analyst--Co-op---DA-AI_Req-65914"
-  },
-  "e0805d4640d295a3": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, PGC Creator Strategy",
-    "url": "https://lifeattiktok.com/search/7667933770819897605"
   },
   "e08413bbf0919170": {
     "company": "Cisco",
@@ -20447,11 +20375,11 @@
     "title": "Software Engineering Intern - Compiler",
     "url": "https://zapply.jobs/l/d/oracle-texas-instruments-25019103?s=gh-internships-2027"
   },
-  "e34ea021cce8a0fd": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Frontend Engineer Intern, TikTok-Open Platform",
-    "url": "https://lifeattiktok.com/search/7667935739300792629"
+  "e343fa99faaf336b": {
+    "company": "Celestica",
+    "first_seen": "2026-12-03",
+    "title": "AI Agent Developer and Sales Enablement Intern",
+    "url": "https://go.vansh.nyc/1QW"
   },
   "e360f18a171facb1": {
     "company": "GlobalFoundries",
@@ -20813,12 +20741,6 @@
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/13A"
   },
-  "e77db6f89b4a4d75": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Agentic Creation-Effect Platform",
-    "url": "https://lifeattiktok.com/search/7668445566565321013"
-  },
   "e78214a46a604379": {
     "company": "Cadence (University)",
     "first_seen": "2026-09-06",
@@ -21142,12 +21064,6 @@
     "first_seen": "2026-11-26",
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/1JN"
-  },
-  "ebade8417e464d53": {
-    "company": "Microsoft",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern, Data Platform/Analytics",
-    "url": "https://apply.careers.microsoft.com/careers?query=intern&start=0&location=untied+states&sort_by=relevance&filter_include_remote=1&filter_include_relocation=0&pid=1970393556922931"
   },
   "ebb5109fa06ac564": {
     "company": "State Street",
@@ -21473,12 +21389,6 @@
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/3O"
   },
-  "ef244c554ee18520": {
-    "company": "Capital One",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Technology-Internship-Program---Summer-2027_R244387-1"
-  },
   "ef27766cae3cd6ec": {
     "company": "Leidos",
     "first_seen": "2026-09-18",
@@ -21773,12 +21683,6 @@
     "title": "AI/ML Software Engineer Intern",
     "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701-1"
   },
-  "f1a069a1e492ee07": {
-    "company": "RenderATL",
-    "first_seen": "2026-08-04",
-    "title": "Software Engineer Intern",
-    "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7800617003"
-  },
   "f1b3bbff5b56a1d3": {
     "company": "TikTok",
     "first_seen": "2026-10-25",
@@ -22030,12 +21934,6 @@
     "first_seen": "2026-12-01",
     "title": "Software Engineer Intern",
     "url": "https://go.vansh.nyc/1MV"
-  },
-  "f478eeb7c2eb9ef0": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Backend Software Engineer Intern, Search",
-    "url": "https://lifeattiktok.com/search/7667933335084124469"
   },
   "f4b25703dcd9ead9": {
     "company": "AeroVironment",
@@ -22852,12 +22750,6 @@
     "first_seen": "2026-09-12",
     "title": "Undergrad Intern – Software Engineer – Amgen’s Technology & Medical Organizations (Summer 2027)",
     "url": "https://zapply.jobs/l/d/workday-amgen-careers-R-255719?s=gh-internships-2027"
-  },
-  "fd15c8f25b6a0258": {
-    "company": "TikTok",
-    "first_seen": "2026-08-04",
-    "title": "Frontend Software Engineer Intern, Ads Measurement Signal and Privacy",
-    "url": "https://lifeattiktok.com/search/7668584161852229893"
   },
   "fd26007845bd0062": {
     "company": "Aptiv",
